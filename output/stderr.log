@@ -1,0 +1,4 @@
+2025-11-16 12:53:57,376 - RPA.core.certificates - INFO - Truststore not in use, HTTPS traffic validated against `certifi` package. (requires Python 3.10.12 and 'pip' 23.2.1 at minimum)
+[ WARN ] exexcutable_path is being deprecated. Please use service to configure the driver's executable_path as per documentation.
+[ ERROR ] An error occurred while fetching table data: Message: Failed to decode response from marionette
+

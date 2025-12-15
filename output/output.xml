@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.1.1 (Python 3.10.12 on win32)" generated="20251116 12:53:57.389" rpa="true" schemaversion="4">
+<suite id="s1" name="Tasks" source="C:\Users\Admin.GFIL-QUICKFOX-1\Documents\Goodwill RPA\NRB_Download\tasks.robot">
+<test id="s1-t1" name="RPA Task" line="7">
+<kw name="Setup Platform Components" library="Bot">
+<msg timestamp="20251116 12:53:59.174" level="INFO">Resolving path: C:/Users/Admin.GFIL-QUICKFOX-1/Documents/Goodwill RPA/NRB_Download/devdata/vault.json</msg>
+<msg timestamp="20251116 12:53:59.182" level="INFO">Retrieved vault: email_cred</msg>
+<msg timestamp="20251116 12:53:59.183" level="INFO">Resolving path: C:/Users/Admin.GFIL-QUICKFOX-1/Documents/Goodwill RPA/NRB_Download/devdata/vault.json</msg>
+<msg timestamp="20251116 12:53:59.183" level="INFO">Retrieved vault: nrb_cred</msg>
+<msg timestamp="20251116 12:53:59.184" level="INFO">Resolving path: C:/Users/Admin.GFIL-QUICKFOX-1/Documents/Goodwill RPA/NRB_Download/devdata/vault.json</msg>
+<msg timestamp="20251116 12:53:59.185" level="INFO">Retrieved vault: xtract_credentials</msg>
+<msg timestamp="20251116 12:53:59.185" level="INFO">Resolving path: C:/Users/Admin.GFIL-QUICKFOX-1/Documents/Goodwill RPA/NRB_Download/devdata/vault.json</msg>
+<msg timestamp="20251116 12:53:59.186" level="INFO">Retrieved vault: bot_database</msg>
+<status status="PASS" starttime="20251116 12:53:59.139" endtime="20251116 12:53:59.186"/>
+</kw>
+<kw name="Start" library="Bot">
+<msg timestamp="20251116 12:53:59.187" level="INFO">Resolving path: C:/Users/Admin.GFIL-QUICKFOX-1/Documents/Goodwill RPA/NRB_Download/devdata/vault.json</msg>
+<msg timestamp="20251116 12:53:59.187" level="INFO">Retrieved vault: email_cred</msg>
+<msg timestamp="20251116 12:53:59.188" level="INFO">Resolving path: C:/Users/Admin.GFIL-QUICKFOX-1/Documents/Goodwill RPA/NRB_Download/devdata/vault.json</msg>
+<msg timestamp="20251116 12:53:59.188" level="INFO">Retrieved vault: nrb_cred</msg>
+<msg timestamp="20251116 12:53:59.189" level="INFO">Resolving path: C:/Users/Admin.GFIL-QUICKFOX-1/Documents/Goodwill RPA/NRB_Download/devdata/vault.json</msg>
+<msg timestamp="20251116 12:53:59.189" level="INFO">Retrieved vault: xtract_credentials</msg>
+<msg timestamp="20251116 12:53:59.190" level="INFO">Resolving path: C:/Users/Admin.GFIL-QUICKFOX-1/Documents/Goodwill RPA/NRB_Download/devdata/vault.json</msg>
+<msg timestamp="20251116 12:53:59.192" level="INFO">Retrieved vault: bot_database</msg>
+<msg timestamp="20251116 12:53:59.192" level="INFO"> Before run.... Setting up</msg>
+<msg timestamp="20251116 12:53:59.192" level="INFO">Setting up NRB component and database</msg>
+<msg timestamp="20251116 12:53:59.193" level="INFO">Resolving path: C:/Users/Admin.GFIL-QUICKFOX-1/Documents/Goodwill RPA/NRB_Download/devdata/vault.json</msg>
+<msg timestamp="20251116 12:53:59.308" level="INFO">Created/verified table nrb_table</msg>
+<msg timestamp="20251116 12:53:59.308" level="INFO">Resolving path: C:/Users/Admin.GFIL-QUICKFOX-1/Documents/Goodwill RPA/NRB_Download/devdata/vault.json</msg>
+<msg timestamp="20251116 12:53:59.339" level="INFO">Created/verified table manual_uploads</msg>
+<msg timestamp="20251116 12:53:59.339" level="INFO">Created/verified table manual_uploads</msg>
+<msg timestamp="20251116 12:53:59.339" level="INFO">Run Item: {'started_at': '2025-11-16 12:53:59', 'completed_at': '2025-11-16 12:53:59', 'status': 'Completed', 'report_data': {}, 'is_ticket': False, 'notification': {}}</msg>
+<msg timestamp="20251116 12:53:59.348" level="INFO">Starting the work of execute run-------- </msg>
+<msg timestamp="20251116 12:53:59.348" level="INFO">Opening NRB website...</msg>
+<msg timestamp="20251116 12:53:59.348" level="WARN">exexcutable_path is being deprecated. Please use service to configure the driver's executable_path as per documentation.</msg>
+<msg timestamp="20251116 12:53:59.348" level="INFO">Opening browser 'firefox' to base url 'https://acstatus.nrb.org.np/'.</msg>
+<msg timestamp="20251116 12:54:07.065" level="INFO">Logging in to NRB site...</msg>
+<msg timestamp="20251116 12:54:07.088" level="INFO">Typing text '13018000' into text field '//input[@name='login']'.</msg>
+<msg timestamp="20251116 12:54:07.116" level="INFO">Typing text 'acstatus@123#' into text field '//input[@name='password']'.</msg>
+<msg timestamp="20251116 12:54:07.262" level="INFO">Clicking button '//button'.</msg>
+<msg timestamp="20251116 12:54:09.571" level="INFO">Fetching table data from NRB website...</msg>
+<msg timestamp="20251116 12:54:10.733" level="ERROR">An error occurred while fetching table data: Message: Failed to decode response from marionette
+</msg>
+<msg timestamp="20251116 12:54:10.734" level="INFO">No NRB records found</msg>
+<msg timestamp="20251116 12:54:10.734" level="FAIL">InvalidSessionIdException: Message: Tried to run command without establishing a connection
+</msg>
+<status status="FAIL" starttime="20251116 12:53:59.186" endtime="20251116 12:54:10.736"/>
+</kw>
+<kw name="Teardown" library="Bot" type="TEARDOWN">
+<msg timestamp="20251116 12:54:10.737" level="INFO">Logging out from portals....</msg>
+<msg timestamp="20251116 12:54:10.737" level="INFO">logging out from NRB</msg>
+<msg timestamp="20251116 12:54:10.738" level="INFO">Browser not closed properly..!! </msg>
+<status status="PASS" starttime="20251116 12:54:10.737" endtime="20251116 12:54:10.738"/>
+</kw>
+<status status="FAIL" starttime="20251116 12:53:59.139" endtime="20251116 12:54:10.739">InvalidSessionIdException: Message: Tried to run command without establishing a connection
+</status>
+</test>
+<doc>Template robot main suite.</doc>
+<status status="FAIL" starttime="20251116 12:53:57.389" endtime="20251116 12:54:10.739"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tasks</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Tasks">Tasks</stat>
+</suite>
+</statistics>
+<errors>
+<msg timestamp="20251116 12:53:59.348" level="WARN">exexcutable_path is being deprecated. Please use service to configure the driver's executable_path as per documentation.</msg>
+<msg timestamp="20251116 12:54:10.733" level="ERROR">An error occurred while fetching table data: Message: Failed to decode response from marionette
+</msg>
+</errors>
+</robot>

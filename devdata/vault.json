@@ -1,0 +1,28 @@
+{
+    "bot_database":{
+        "host": "localhost",
+        "username": "postgres",
+        "password": "admin",
+        "port":"5432",
+        "dbname": "labotdb"
+    },
+    "nrb_cred": {
+        "nrb_url": "https://acstatus.nrb.org.np/",
+        "username": "13018000",
+        "password": "acstatus@123#",
+        "browser_profile_path": "C:/Users/Admin.GFIL-QUICKFOX-1/AppData/Roaming/Mozilla/Firefox/Profiles/cpyen4u1.default",
+        "executable_driver": "C:/drivers/geckodriver.exe"
+    },
+    "email_cred":{
+        "host":"192.168.207.24",
+        "port": "587",
+        "email": "shresthasaurab030@gmail.com",
+        "password": "wmsverufhvrcmapl ",
+        "recipients": "saurab@quickfoxconsulting.com",
+        "server" : "smtp.gmail.com"
+    },
+    "xtract_credentials":{
+        "username": "nrb@email.com",
+        "password": "Qwert@1234"
+    }
+}

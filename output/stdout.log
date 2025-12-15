@@ -1,0 +1,30 @@
+==============================================================================
+Tasks :: Template robot main suite.                                           
+==============================================================================
+RPA Task                                                              
+
+All files and folders inside 'C:\Users\Admin.GFIL-QUICKFOX-1\Documents\Goodwill RPA\NRB_Download\DOWNLOAD_DIRECTORY' have been deleted.
+
+
+Setting  database
+Run Item: {'started_at': '2025-11-16 12:53:59', 'completed_at': '2025-11-16 12:53:59', 'status': 'Completed', 'report_data': {}, 'is_ticket': False, 'notification': {}}
+
+
+Downloading NRB PDFs
+
+
+RESULTS :
+
+
+CLOSING BROWSER
+
+
+Browser not closed properly..!! 
+| FAIL |
+InvalidSessionIdException: Message: Tried to run command without establishing a connection
+------------------------------------------------------------------------------
+Tasks :: Template robot main suite.                                   | FAIL |
+1 task, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\Admin.GFIL-QUICKFOX-1\Documents\Goodwill RPA\NRB_Download\output\output.xml
+Log:     C:\Users\Admin.GFIL-QUICKFOX-1\Documents\Goodwill RPA\NRB_Download\output\log.html

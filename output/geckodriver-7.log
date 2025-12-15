@@ -1,0 +1,20 @@
+1760505818949	geckodriver	INFO	Listening on 127.0.0.1:60886
+1760505822004	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "60887" "--remote ... emote" "-profile" "C:\\Users\\Admin.GFIL-QUICKFOX-1\\AppData\\Local\\robocorp\\temp\\db9b299eba9aa6e1\\rust_mozprofileUafchT"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1760505822273	Marionette	INFO	Marionette enabled
+1760505822338	Marionette	INFO	Listening on port 58060
+WebDriver BiDi listening on ws://127.0.0.1:60887
+Read port: 58060
+1760505822468	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://acstatus.nrb.org.np."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://acstatus.nrb.org.np."
+1760505832135	Marionette	INFO	Stopped listening on port 58060
+Dynamically enable window occlusion 1
+console.error: "Failed to fetch https://spocs.getpocket.com/user:" "NetworkError when attempting to fetch resource."
+console.error: (new TypeError("NetworkError when attempting to fetch resource.", ""))
+console.error: (new Error("OHTTP was configured for https://ads.mozilla.org/v1/delete_user but we couldn't fetch a valid config", "moz-src:///browser/modules/ContextId.sys.mjs", 234))
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: resource://gre/modules/ObliviousHTTP.sys.mjs, line 105: NS_ERROR_XPC_CANT_CONVERT_PRIMITIVE_TO_ARRAY: Cannot convert primitive JavaScript value into an array arg 2 [nsIObliviousHttpService.newChannel]
+JavaScript error: resource://services-settings/RemoteSettingsClient.sys.mjs, line 102: Error: Unknown callback
